@@ -12,6 +12,8 @@ An Oxygen Not Included mod that adds a separate sealed solid conveyor rail, supp
 - 每格需要100 kg金属矿石和10 kg橡胶或塑料。固体运输科技解锁，运输菜单中建造。
 
 ## Installation / 安装
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855949212) | [GitHub Releases](https://github.com/madman2014/oni-sealed-conveyor/releases)
+
 Subscribe in Steam Workshop, or extract the release ZIP's SealedConveyor directory to Documents/Klei/OxygenNotIncluded/mods/Local, then enable the mod and restart. Do not enable the local and Workshop copies simultaneously. Back up the save before installing or removing custom buildings.
 Steam订阅或解压安装包至上述Local目录，启用并重启。不要同时启用本地与工坊副本；安装或移除新增建筑MOD前请备份存档。
 
